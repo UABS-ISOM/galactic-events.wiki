@@ -31,7 +31,8 @@ The title displayed on cursor hover. This can again be anything, even if non-uni
 The view to switch to on activation. This can be null if not needed. Examples: _"ChronozoomMenuView"_.
 * Vector3 **position**   
 Where the item should be plotted. The position is used in the Instantiate method, with the parent set in PlotItems relative to the context / view name.
+* Transform **parent**   
+The transform object of the parent GameObject (e.g. `GalaxyViewContent/SceneLoadHider/HeroView/POIRotation`), which is used as the parent object for the POI being set. Relative to the ViewLoader object in the MainScene.
 
 ## Properties
-* private Transform **parent_POIRot**   
-The transform object of the POIRotation GameObject (e.g. `GalaxyViewContent/SceneLoadHider/HeroView/POIRotation`), which is used as the parent object for all POIs being set under PlotPOI. Relative to the ViewLoader object in the MainScene - which is hydrated with the currently loaded view by `GalaxyExplorer.ViewLoader`.
+_None_
