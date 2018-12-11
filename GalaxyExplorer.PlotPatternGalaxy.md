@@ -1,5 +1,7 @@
 This class serves as a pattern for [[dynamic POIs|GalaxyExplorer.DynamicPOI]], in which it returns a new Vector3 every time it is called. These co-ordinates will make a spiral, based on several input variables.
 
+![Spiral pattern example output screenshot](https://user-images.githubusercontent.com/12828808/49772894-c5f3c400-fd53-11e8-81df-1125e0e0ffd7.PNG)
+
 ## Usage
 This class is not a MonoBehaviour, and thus can be used like any normal C# class.
 
