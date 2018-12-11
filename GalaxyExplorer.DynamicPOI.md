@@ -11,6 +11,9 @@ Here's an example from `GalaxyExplorer.TransitionManager`, where this is primari
 GameObject.Find("/ViewLoader").GetComponent<DynamicPOI>().PlotItems(viewName);
 ```
 
+## CTORs
+_None_
+
 ## Methods
 ### public void PlotItems
 The main method, loads items to plot, and plots them into the scene based on a pattern method.
