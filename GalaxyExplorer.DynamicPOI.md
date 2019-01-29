@@ -26,6 +26,8 @@ A simple string that tells the collector to get the respective items to plot. Sh
 Takes various inputs and plots a single point of interest.
 
 #### Parameters
+* int **index**   
+The index of this POI based on the exhibit list.
 * string **name**   
 The name of the GameObject. Can be anything, but should be unique in the context.
 * string **cardText**   
@@ -38,4 +40,7 @@ Where the item should be plotted. The position is used in the Instantiate method
 The transform object of the parent GameObject (e.g. `GalaxyViewContent/SceneLoadHider/HeroView/POIRotation`), which is used as the parent object for the POI being set. Relative to the ViewLoader object in the MainScene.
 
 ## Properties
-_None_
+* float **poiSpeed**   
+The base speed of the POI's as they move along the rails. Default: `0.1f`
+* float **now**   
+The current year relative to the big bang. Default: `13800000000`
